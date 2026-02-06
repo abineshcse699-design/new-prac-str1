@@ -1,0 +1,20 @@
+<mat-expansion-panel expanded>
+  <mat-expansion-panel-header>
+    <app-group-header
+      [id]="group.id"
+      [code]="group.code"
+      [level]="group.level"
+      [title]="group.title"
+      (delete)="delete.emit(group.id)">
+    </app-group-header>
+  </mat-expansion-panel-header>
+
+  <table>
+    <tbody>
+      <app-characteristic-row
+        *ngFor="let row of group.rows"
+        [row]="row">
+      </app-characteristic-row>
+    </tbody>
+  </table>
+</mat-expansion-panel>

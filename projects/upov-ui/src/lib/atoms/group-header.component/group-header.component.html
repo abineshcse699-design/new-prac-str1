@@ -1,0 +1,8 @@
+<div class="group-header">
+  <span class="order">{{ id }}</span>
+  <span class="code">{{ code }}</span>
+  <span class="level">{{ level }}</span>
+  <span class="title">{{ title }}</span>
+
+  <app-delete-button (clicked)="delete.emit()"></app-delete-button>
+</div>

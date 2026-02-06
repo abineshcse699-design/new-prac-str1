@@ -1,0 +1,26 @@
+td {
+  padding: 14px 16px;
+  font-family: Figtree, sans-serif;
+  font-size: 14px;
+  color: #2b2b2b;
+  border-bottom: 1px solid #e6e6e6;
+  vertical-align: middle;
+}
+
+/* link cell */
+td.link {
+  color: #1c4240;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+td.link:hover {
+  text-decoration: underline;
+}
+
+/* actions cell */
+td.actions {
+  text-align: center;
+  font-size: 20px;
+  cursor: pointer;
+}
